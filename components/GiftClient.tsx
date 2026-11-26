@@ -381,7 +381,7 @@ export default function GiftClient({ data }: Props) {
             >
               <div style={{ width: '100%', height: '340px', position: 'relative', borderRadius: '10px', overflow: 'hidden', marginBottom: '12px' }}>
                 <Image
-                  src="/images/cover.jpg"
+                  src="/images/cover.webp"
                   alt="Moments Cover"
                   fill
                   style={{ objectFit: 'cover' }}
@@ -549,7 +549,7 @@ export default function GiftClient({ data }: Props) {
       <section id="date" className="gift-section">
         <div className="content-wrapper">
           <p className="subtitle">✦ IMPORTANT QUESTION ✦</p>
-          <h1 className="gift-title">Will you stay with me forever?</h1>
+          <h1 className="gift-title">Can you forgive me</h1>
 
           {!hasSaidYes ? (
             <>
